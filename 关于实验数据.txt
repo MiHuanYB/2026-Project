@@ -1,0 +1,32 @@
+xxxxxxxx/
+├─ 项目代码/
+│  ├─ README.md
+│  ├─ demo.py
+│  ├─ identity.py
+│  ├─ anonymize.py
+│  ├─ expression.py
+│  ├─ models/
+│  └─ results/
+│
+└─ 实验数据/
+   ├─ Pins/
+   │  ├─ pins_Adriana Lima/
+   │  │  ├─ Adriana Lima0_0.jpg
+   │  │  └─ ...
+   │  ├─ pins_Mark Zuckerberg/
+   │  └─ ...共105个身份文件夹
+   │
+   ├─ FER-2013/
+   │  ├─ train/
+   │  │  ├─ angry/
+   │  │  ├─ disgust/
+   │  │  ├─ fear/
+   │  │  ├─ happy/
+   │  │  ├─ neutral/
+   │  │  ├─ sad/
+   │  │  └─ surprise/
+   │  └─ test/
+   │     └─ 同样包含七个类别文件夹
+   │
+   └─ CelebA-HQ_64/
+      └─ 参考图片
